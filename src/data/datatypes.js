@@ -346,6 +346,18 @@ const defaultTypesBase = {
     hasPrecision: false,
     noDefault: true,
   },
+  MYPRIMETYPE: {
+    type: "MYPRIMETYPE",
+    color: intColor,
+    checkDefault: (field) => {
+      const primeNumbers = [2, 3, 5, 7, 11, 13];
+      return primeNumbers.includes(Number.parseInt(field.default));
+    },
+    hasCheck: true,
+    isSized: false,
+    hasPrecision: false,
+    canIncrement: false,
+  },
 };
 
 export const defaultTypes = new Proxy(defaultTypesBase, {
