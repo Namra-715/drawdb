@@ -149,6 +149,7 @@ const en = {
     types_info:
       "This feature is meant for object-relational DBMSs like PostgreSQL.\nIf used for MySQL or MariaDB a JSON type will be generated with the corresponding json validation check.\nIf used for SQLite it will be translated to a BLOB.\nIf used for MSSQL a type alias to the first field will be generated.",
     table_deleted: "Table deleted",
+    all_fields_deleted: "All fields deleted",
     area_deleted: "Area deleted",
     note_deleted: "Note deleted",
     relationship_deleted: "Relationship deleted",
